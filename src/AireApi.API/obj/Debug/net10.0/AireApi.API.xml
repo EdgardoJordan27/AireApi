@@ -1,0 +1,38 @@
+<?xml version="1.0"?>
+<doc>
+    <assembly>
+        <name>AireApi.API</name>
+    </assembly>
+    <members>
+        <member name="M:AireApi.API.Controllers.AlertasController.ObtenerPorSensor(System.Int32)">
+            <summary>
+            Obtiene todas las alertas generadas para un sensor especifico.
+            </summary>
+        </member>
+        <member name="M:AireApi.API.Controllers.AuthController.Login(AireApi.Application.DTOs.LoginDto)">
+            <summary>
+            Autentica un usuario y retorna un token JWT valido por 8 horas.
+            </summary>
+        </member>
+        <member name="M:AireApi.API.Controllers.LecturasController.Registrar(AireApi.Application.DTOs.RegistrarLecturaDto)">
+            <summary>
+            Registra una nueva lectura de calidad del aire proveniente de un sensor.
+            </summary>
+        </member>
+        <member name="M:AireApi.API.Controllers.LecturasController.Consultar(System.Nullable{System.Int32},System.Nullable{System.DateTime},System.Nullable{System.DateTime},System.String)">
+            <summary>
+            Consulta lecturas aplicando filtros opcionales por sensor, rango de fechas y tipo de contaminante.
+            </summary>
+        </member>
+        <member name="M:AireApi.API.Controllers.LecturasController.ObtenerEnriquecida(System.Int32)">
+            <summary>
+            Retorna una lectura enriquecida con datos de clima externo (temperatura, humedad, descripcion).
+            </summary>
+        </member>
+        <member name="T:Program">
+            <summary>
+            Auto-generated public partial Program class for top-level statement apps.
+            </summary>
+        </member>
+    </members>
+</doc>

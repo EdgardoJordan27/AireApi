@@ -1,0 +1,15 @@
+C:\Users\edgar\OneDrive\Desktop\2026\Ciclo III\Programacion web-backed\AireApi\src\AireApi.Application\bin\Debug\net10.0\AireApi.Application.deps.json
+C:\Users\edgar\OneDrive\Desktop\2026\Ciclo III\Programacion web-backed\AireApi\src\AireApi.Application\bin\Debug\net10.0\AireApi.Application.dll
+C:\Users\edgar\OneDrive\Desktop\2026\Ciclo III\Programacion web-backed\AireApi\src\AireApi.Application\bin\Debug\net10.0\AireApi.Application.pdb
+C:\Users\edgar\OneDrive\Desktop\2026\Ciclo III\Programacion web-backed\AireApi\src\AireApi.Application\bin\Debug\net10.0\AireApi.Domain.dll
+C:\Users\edgar\OneDrive\Desktop\2026\Ciclo III\Programacion web-backed\AireApi\src\AireApi.Application\bin\Debug\net10.0\AireApi.Domain.pdb
+C:\Users\edgar\OneDrive\Desktop\2026\Ciclo III\Programacion web-backed\AireApi\src\AireApi.Application\obj\Debug\net10.0\AireApi.Application.csproj.AssemblyReference.cache
+C:\Users\edgar\OneDrive\Desktop\2026\Ciclo III\Programacion web-backed\AireApi\src\AireApi.Application\obj\Debug\net10.0\AireApi.Application.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\edgar\OneDrive\Desktop\2026\Ciclo III\Programacion web-backed\AireApi\src\AireApi.Application\obj\Debug\net10.0\AireApi.Application.AssemblyInfoInputs.cache
+C:\Users\edgar\OneDrive\Desktop\2026\Ciclo III\Programacion web-backed\AireApi\src\AireApi.Application\obj\Debug\net10.0\AireApi.Application.AssemblyInfo.cs
+C:\Users\edgar\OneDrive\Desktop\2026\Ciclo III\Programacion web-backed\AireApi\src\AireApi.Application\obj\Debug\net10.0\AireApi.Application.csproj.CoreCompileInputs.cache
+C:\Users\edgar\OneDrive\Desktop\2026\Ciclo III\Programacion web-backed\AireApi\src\AireApi.Application\obj\Debug\net10.0\AireApi..775B8A69.Up2Date
+C:\Users\edgar\OneDrive\Desktop\2026\Ciclo III\Programacion web-backed\AireApi\src\AireApi.Application\obj\Debug\net10.0\AireApi.Application.dll
+C:\Users\edgar\OneDrive\Desktop\2026\Ciclo III\Programacion web-backed\AireApi\src\AireApi.Application\obj\Debug\net10.0\refint\AireApi.Application.dll
+C:\Users\edgar\OneDrive\Desktop\2026\Ciclo III\Programacion web-backed\AireApi\src\AireApi.Application\obj\Debug\net10.0\AireApi.Application.pdb
+C:\Users\edgar\OneDrive\Desktop\2026\Ciclo III\Programacion web-backed\AireApi\src\AireApi.Application\obj\Debug\net10.0\ref\AireApi.Application.dll
